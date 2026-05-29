@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ukraine Russland</title>
+  <link rel="stylesheet" href="Ukraine Russland Krieg.css">
+</head>
+<body>
+
+  <div class="left-frame"></div>
+  <div class="left-decoration"></div>
+
+  <div class="right-decoration"></div>
+  <div class="right-frame"></div>
+
+  <div class="content">
+
+    <h1>Ukraine Russland Krieg</h1>
+    <h2>Konflikt und Zeitstrahl</h2>
+
+    <p class="intro">
+      Auf dieser Seite kannst du wichtige Jahre und Ereignisse zum Konflikt
+      zwischen Russland und der Ukraine selber eintragen.
+    </p>
+
+    <h3>Zeitstrahl</h3>
+
+    <table class="timeline-table">
+      <tr>
+        <th>Jahr / Datum</th>
+        <th>Was geschah?</th>
+        <th>Bild</th>
+      </tr>
+      <tr>
+        <td>
+          <img src="WhatsApp Image 2026-03-13 at 14.09.52.jpeg" class="timeline-image">
+        </td>
+        <td>1. In den frühen Morgenstunden begann Russland mit einem großangelegten Angriff auf die Ukraine. <br>
+        2. Russische Raketen trafen militärische Ziele und Flughäfen in vielen ukrainischen Städten. <br>
+      3. Kurz vor dem Angriff erklärte der russische Präsident Wladimir Putin, Russland beginne eine „militärische Spezialoperation“.<br>
+    4. Putin dachte, sie würden die Ukraine in wenigen Tagen besiegen und die Regierung stürzen. <br>
+  Jedoch begannen ukrainische Soldaten und viele Freiwillige, sich gegen die Angriffe zu wehren. <br>
+5. Dadurch wurde aus dem schnellen Angriff ein grosser Krieg, der bis heute andauert.</td>
+    <td>
+      <img src="grafik-kriegsverlauf-100-768xauto.jpg" class="timeline-image">
+
+      <p class="timeline-caption">Karte der Angriffe Russlands auf die Ukraine im Februar 2022</p>
+    </td>
+      </tr>
+      <tr>
+        <td>
+          <img src="ChatGPT Image 27. März 2026, 13_45_48.png" class="timeline-image">
+        </td>
+        <td>Am 24. Februar 2022 begann Russland eine grossangelegte Invasion der Ukraine. In den ersten Tagen griffen russische Truppen die Ukraine aus mehreren Richtungen gleichzeitig an:
+<br> <br>
+Norden: Angriff aus Belarus Richtung Hauptstadt Kiew
+<br> <br>
+Osten: Angriffe im Donbas-Gebiet
+<br> <br>
+Süden: Vormarsch von der Krim
+<br> <br>
+Besonders wichtig war der Angriff auf Kiew, da Russland versuchte, die Regierung schnell zu stürzen.
+Der Flughafen Hostomel bei Kiew wurde heftig umkämpft, da er strategisch wichtig war.
+<br> <br>
+Gleichzeitig wurden viele Städte mit Raketen beschossen, darunter:
+<br> <br>
+1. Charkiw
+<br> <br>
+2. Mariupol
+<br> <br>
+3. Tschernihiw
+<br> <br>
+Viele Zivilisten flohen aus ihren Städten, und es entstand eine große Flüchtlingsbewegung.
+<br>
+Ziel Russlands: schneller Sieg und Kontrolle über die Ukraine</td>
+    <td>
+      <img src="WhatsApp Image 2026-03-27 at 13.51.34.jpeg" class="timeline-image">
+      <img src="c44ff9.webp" class="timeline-image">
+    </td>
+      </tr>
+      </tr>
+      <tr>
+        <td>
+          <img src="8. Mai. 2026.png" class="timeline-image">
+        </td>
+        <td>
+          1. Russland und Ukraine warfen sich gegenseitig vor,<br>
+          eine angekündigte Waffenruhe rund um den russischen „Victory Day“ verletzt zu haben. <br> <br>
+2. Ukrainische Drohnenangriffe auf Ziele tief in Russland – darunter nahe Moskau und militärische Infrastruktur – sorgten für erhöhte Alarmbereitschaft. <br> <br>
+3. Russland reduzierte seine traditionelle Militärparade aus Sicherheitsgründen deutlich; schwere Militärtechnik fehlte weitgehend. <br> <br>
+4. Die Spannungen vor dem 9.-Mai-Feiertag („Tag des Sieges“) dominierten die politische und militärische Lage.</td>
+<td>
+  <img src="Sovjet Union 8. Mai.webp" class="timeline-image">
+  <img src="Ukraine Russland Deutschland Frankreich.jpg" class="timeline-image">
+</td>
+      </tr>
+<button onclick="neuesEreignis()">Neues Ereignis generieren</button>
+<script>
+function neuesEreignis() {
+
+  const ereignisse = [
+    [
+      "Russland und Ukraine werfen sich gegenseitig vor, eine Waffenruhe verletzt zu haben.",
+      "Militärische Aktivitäten wurden in mehreren Regionen verstärkt.",
+      "Beide Seiten berichten von Angriffen und Gegenangriffen.",
+      "Internationale Beobachter zeigen sich besorgt über die Lage."
+    ],
+    [
+      "Ukrainische Drohnen griffen Ziele tief in Russland an.",
+      "Unter anderem wurden Gebiete nahe Moskau gemeldet.",
+      "Militärische Infrastruktur wurde beschädigt.",
+      "In mehreren Regionen wurde Luftalarm ausgelöst."
+    ],
+    [
+      "Russland reduzierte seine Militärparade aus Sicherheitsgründen.",
+      "Schwere Militärtechnik war kaum sichtbar.",
+      "Die Veranstaltung wurde verkürzt durchgeführt.",
+      "Die Sicherheitsmaßnahmen wurden stark erhöht."
+    ],
+    [
+      "Die Spannungen vor dem 9. Mai nahmen deutlich zu.",
+      "Politische Aussagen verschärften die Situation.",
+      "Internationale Reaktionen folgten schnell.",
+      "Diplomatische Lösungen bleiben schwierig."
+    ]
+  ];
+
+  const randomEvent = ereignisse[Math.floor(Math.random() * ereignisse.length)];
+
+  const datum = new Date().toLocaleDateString("de-DE");
+
+  const table = document.querySelector(".timeline-table");
+
+  const newRow = table.insertRow(-1);
+
+  // TEXT als Liste (1., 2., 3.)
+  let textHTML = "";
+  randomEvent.forEach((punkt, index) => {
+    textHTML += (index + 1) + ". " + punkt + "<br><br>";
+  });
+
+  newRow.innerHTML = `
+    <td>${datum}</td>
+    <td>${textHTML}</td>
+  `;
+}
+</script>
+      <tr>
+        <td>____</td>
+        <td>________________________________________________________</td>
+      </tr>
+      <tr>
+        <td>____</td>
+        <td>________________________________________________________</td>
+      </tr>
+      <tr>
+        <td>____</td>
+        <td>________________________________________________________</td>
+      </tr>
+    </table>
+
+  </div>
+
+</body>
+</html>
